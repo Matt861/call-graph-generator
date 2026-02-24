@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug current file (with args)",
+      "type": "python",
+      "request": "launch",
+      "program": "${file}",
+      "console": "integratedTerminal",
+      "args": [
+        "--repo", "https://github.com/qos-ch/logback",
+        "--include-prefix", "ch.qos.logback",
+        "--focus", "\"ch.qos.logback.classic.Logger:\"",
+        "--depth", "3",
+        "direction", "both",
+        "--out", "logback.dot",
+        "--render", "svg"
+      ],
+      "justMyCode": true
+    }
+  ]
+}
